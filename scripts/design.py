@@ -6,16 +6,15 @@ P=dict(DeskWidth=1524,DeskDepth=762,DeskHeight=749.3,DeskTopThickness=25,DeskLeg
  BaseModuleHeight=750,ExtensionModuleHeight=300,HalfModuleHeight=150,TallModuleHeight=450,ShelfWidth=420,ShelfDepth=370,ShelfSpacing=220,
  InstrumentRearClearance=70,InstrumentSideClearance=25,MonitorX=495.5,MonitorY=650,MonitorZ=1020,MonitorDepth=55,VESAPitch=100,
  BoltDiameter=8,BoltHole=9,PanelBoltHole=6.5,CutterDiameter=3.175,DogboneRadius=1.5875,FitAllowance=0.3,PanelStandoff=25,
- StoragePitch=100,CabinetX=-690,CabinetY=50,CabinetZ=0,DrawerExtension=500,PrinterX=-690,PrinterY=10,PrinterZ=818,
+ StoragePitch=100,CabinetX=-690,CabinetY=50,CabinetZ=0,DrawerExtension=500,PrinterX=-668.5,PrinterY=115.5,PrinterZ=686,
  CNCX=1660,CNCY=50,CNCZ=818,PCX=1120,PCY=100,PCZ=80,PCOrientation=0,MaxHeight=2300,CeilingHeight=2440,
  KneeWidth=900,KneeDepth=600,KneeHeight=650,ChairClearance=900,ServiceClearance=600,SheetWidth=1220,SheetLength=2440,NestGap=10,
  ScopeX=50,ScopeY=380,ScopeZ=988,GeneratorX=50,GeneratorY=300,GeneratorZ=1208,
- RackGap=35,SideStationWidth=650,SideStationDepth=750,StationDeckHeight=800,EyeX=762,EyeY=-150,EyeZ=1210)
+ RackGap=35,EyeX=762,EyeY=-150,EyeZ=1210)
 # W,D,H, mass kg (-1 = unknown), provenance
 E={
 'PC':(254,508,508,-1,'User dimensions; upright; mass unknown'),
-'Printer':(406,610,508,-1,'User planning envelope; chassis 363x402x448 excluding spool'),
-'Printer_Chassis':(363,402,448,10.8,'Flashforge AD5M manufacturer; nested reference hidden'),
+'Printer':(363,402,448,10.8,'Adventurer 5M chassis excluding spool'),
 'Monitor':(533,55,330,-1,'User width/height; depth and VESA unconfirmed'),
 'Oscilloscope':(312,133,151,2.6,'SDS824X-HD; Siglent SDS800X HD datasheet'),
 'Function_Generator':(260,296,107,-1,'SDG1022X Plus; user provisional'),
@@ -33,7 +32,6 @@ E={
 'Power_Strip':(400,65,45,-1,'Certified purchased unit reservation'),
 'LED':(1100,25,15,-1,'Purchased low voltage task light reservation'),
 'Keyboard':(450,150,25,-1,'Adjustable reservation'),
-'Spool':(210,80,210,-1,'Spool and holder bounding envelope'),
 'Component_Bin':(90,150,70,-1,'Purchased or printed bin reservation'),
 }
 CONFIGS={'Compact':dict(tiers=0,desk_mounted=True,storage_rows=1),'Standard':dict(tiers=1,desk_mounted=False,storage_rows=2),'Maximum_Storage':dict(tiers=2,desk_mounted=False,storage_rows=3)}

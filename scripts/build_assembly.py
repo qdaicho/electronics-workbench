@@ -9,7 +9,7 @@ R0=A.Rotation(); RX=A.Rotation(V(1,0,0),90)
 BEAM_X=A.Rotation(V(0,1,0),90); BEAM_Y=A.Rotation(V(1,0,0),-90)
 LEFT=A.Rotation(V(0,1,0),V(0,0,1),V(1,0,0),'ZXY')
 RIGHT=A.Rotation(V(0,-1,0),V(0,0,1),V(-1,0,0),'ZXY')
-GROUPS=['Existing_Desk','Structural_Base_Frame','Rear_Wall','Left_Wall','Right_Wall','Vertical_Extensions','SKADIS_Panels','Instrument_Shelves','Monitor_Mount','PC_Station','Printer_Station','CNC3018_Station','Filing_Cabinet','Power_And_Cable_Management','Component_Storage','Equipment_Reference_Models','Fasteners_And_Connectors','Top_Cap','Nut_Cartridges','Anti_Tip_Interfaces']
+GROUPS=['Existing_Desk', 'Structural_Base_Frame', 'Rear_Wall', 'Left_Wall', 'Right_Wall', 'Monitor_Mount', 'PC_Station', 'Filing_Cabinet', 'Power_And_Cable_Management', 'Fasteners_And_Connectors', 'Top_Cap']
 BUILDS={}
 def loadsrc(key):
  if key in DOCS:return DOCS[key][1]
@@ -109,17 +109,9 @@ def build(config,output=None,access=False):
  for xx in [1080,1402]:
   for yy in [80,620]:
    link('TT_PCHanger','PC_Station',(xx,yy,80));link('TT_PCHangerPlate','PC_Station',(xx-21,yy-17,H-P['DeskTopThickness']-4))
- # Approved printer / filing cabinet unit, retained at its original positions.
- def printer_station(x,y):
-  g='Printer_Station'
-  for xx in [x,x+650-n]:
-   for yy in [y,y+750-b]:link('StationPost',g,(xx,yy,0))
-  for yy in [y,y+750-b]:link('StationRail',g,(x+n,yy,800-b+n),BEAM_X)
-  for xx in [x,x+650-n]:link('StationSideRail',g,(xx,y+n,800),BEAM_Y)
-  link('MachineDeck',g,(x,y,800));link('StationRearBrace',g,(x,y+768,500),RX);link('StationSideBrace',g,(x-18,y,500),LEFT)
- printer_station(-780,0)
- link('REF_Printer','Printer_Station',(P['PrinterX'],P['PrinterY'],P['PrinterZ']));link('REF_Spool','Printer_Station',(-580,630,830))
  cabinet=link('REF_Filing_Cabinet','Filing_Cabinet',(P['CabinetX'],P['CabinetY'],P['CabinetZ']))
+ link("REF_Printer","Filing_Cabinet",(P["PrinterX"],P["PrinterY"],P["PrinterZ"]),label="Flashforge Adventurer 5M — chassis")
+ sub["Filing_Cabinet"].Label="Filing cabinet + Adventurer 5M"
  zones=doc.addObject('App::DocumentObjectGroup','Clearance_Zones')
  def zone(name,pos,size):
   o=doc.addObject('Part::Box',name);o.Length,o.Width,o.Height=size;o.Placement.Base=V(*pos);zones.addObject(o);o.Visibility=False

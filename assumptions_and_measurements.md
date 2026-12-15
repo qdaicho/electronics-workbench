@@ -8,4 +8,4 @@ Ordinary plywood is not automatically light. Mass is estimated from modeled volu
 
 The four U-bolt clamp plates tie the shell to the steel legs; gravity load bears on the tabletop. Protective liners and plywood can creep, and thin tube can deform under over-tightening. The simplified clamps have no separate positive apron uplift stop. Verify fit and retention on the real desk. A clamped rack and desk can still tip together; no wall anchorage or proven overturning margin is included.
 
-Power strip, task light and articulated monitor arm are purchased-item reservations with mounting provisions to be verified. Cabinet/printer/PC positions are preserved. The user-selected hook scheme uses long plywood-compatible hooks; ordinary IKEA hook-neck fit is not assumed.
+Power strip, task light and articulated monitor arm are purchased-item reservations with mounting provisions to be verified. The 363 × 402 × 448 mm printer chassis is centered on the 406 × 533 × 686 mm cabinet. Spool and cable clearances are excluded. The user-selected hook scheme uses long plywood-compatible hooks; ordinary IKEA hook-neck fit is not assumed.

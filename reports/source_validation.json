@@ -85,42 +85,12 @@
       "solids": 1,
       "unconstrained": []
     },
-    "MachineDeck": {
-      "valid": true,
-      "solids": 1,
-      "unconstrained": []
-    },
     "MonitorPlate": {
       "valid": true,
       "solids": 1,
       "unconstrained": []
     },
     "PCDeck": {
-      "valid": true,
-      "solids": 1,
-      "unconstrained": []
-    },
-    "StationPost": {
-      "valid": true,
-      "solids": 1,
-      "unconstrained": []
-    },
-    "StationRail": {
-      "valid": true,
-      "solids": 1,
-      "unconstrained": []
-    },
-    "StationRearBrace": {
-      "valid": true,
-      "solids": 1,
-      "unconstrained": []
-    },
-    "StationSideBrace": {
-      "valid": true,
-      "solids": 1,
-      "unconstrained": []
-    },
-    "StationSideRail": {
       "valid": true,
       "solids": 1,
       "unconstrained": []

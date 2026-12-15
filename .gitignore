@@ -5,3 +5,5 @@ __pycache__/
 *.zip
 reports/development_history/
 reports/current_display.json
+
+reports/geometry_validation.json

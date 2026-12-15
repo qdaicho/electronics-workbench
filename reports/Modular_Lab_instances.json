@@ -2089,162 +2089,6 @@
   },
   {
     "name": "Component174",
-    "label": "StationPost",
-    "part": "StationPost",
-    "group": "Printer_Station",
-    "pos": [
-      -780,
-      0,
-      0
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component175",
-    "label": "StationPost001",
-    "part": "StationPost",
-    "group": "Printer_Station",
-    "pos": [
-      -780,
-      661.1,
-      0
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component176",
-    "label": "StationPost002",
-    "part": "StationPost",
-    "group": "Printer_Station",
-    "pos": [
-      -168.1,
-      0,
-      0
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component177",
-    "label": "StationPost003",
-    "part": "StationPost",
-    "group": "Printer_Station",
-    "pos": [
-      -168.1,
-      661.1,
-      0
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component178",
-    "label": "StationRail",
-    "part": "StationRail",
-    "group": "Printer_Station",
-    "pos": [
-      -741.9,
-      0,
-      749.2
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component179",
-    "label": "StationRail001",
-    "part": "StationRail",
-    "group": "Printer_Station",
-    "pos": [
-      -741.9,
-      661.1,
-      749.2
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component180",
-    "label": "StationSideRail",
-    "part": "StationSideRail",
-    "group": "Printer_Station",
-    "pos": [
-      -780,
-      38.1,
-      800
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component181",
-    "label": "StationSideRail001",
-    "part": "StationSideRail",
-    "group": "Printer_Station",
-    "pos": [
-      -168.1,
-      38.1,
-      800
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component182",
-    "label": "MachineDeck",
-    "part": "MachineDeck",
-    "group": "Printer_Station",
-    "pos": [
-      -780,
-      0,
-      800
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component183",
-    "label": "StationRearBrace",
-    "part": "StationRearBrace",
-    "group": "Printer_Station",
-    "pos": [
-      -780,
-      768,
-      500
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component184",
-    "label": "StationSideBrace",
-    "part": "StationSideBrace",
-    "group": "Printer_Station",
-    "pos": [
-      -798,
-      0,
-      500
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component185",
-    "label": "REF_Printer",
-    "part": "REF_Printer",
-    "group": "Printer_Station",
-    "pos": [
-      -690,
-      10,
-      818
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component186",
-    "label": "REF_Spool",
-    "part": "REF_Spool",
-    "group": "Printer_Station",
-    "pos": [
-      -580,
-      630,
-      830
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component187",
     "label": "REF_Filing_Cabinet",
     "part": "REF_Filing_Cabinet",
     "group": "Filing_Cabinet",
@@ -2252,6 +2096,18 @@
       -690,
       50,
       0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component175",
+    "label": "Flashforge Adventurer 5M \u2014 chassis",
+    "part": "REF_Printer",
+    "group": "Filing_Cabinet",
+    "pos": [
+      -668.5,
+      115.5,
+      686
     ],
     "visible": true
   }

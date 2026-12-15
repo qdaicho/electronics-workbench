@@ -9,8 +9,8 @@ def run():
   exec((root/'scripts/preview_style.py').read_text().split('def render():')[0],ns)
   for name,path in [('Maximum_Storage',root/'freecad/configurations/Maximum_Storage.FCStd'),('Open_Work',root/'freecad/configurations/Open_Work.FCStd'),('Modular_Lab',root/'freecad/configurations/Modular_Lab.FCStd'),('Master',root/'freecad/Electronics_Workbench_Assembly.FCStd')]:
    d=App.openDocument(str(path));records=json.loads((root/'reports'/f'{"Modular_Lab" if name=="Master" else name}_instances.json').read_text());ns['style'](d,records)
-   d.Label='Workbench — REV 12 — MONOLITHIC — '+name
-   d.Assembly.Label='REV 12 · tabletop-bearing walls + flat shelves'
+   d.Label='Workbench — REV 13 — MONOLITHIC — '+name
+   d.Assembly.Label='REV 13 · tabletop-bearing walls + flat shelves'
    d.save()
    if name!='Master':App.closeDocument(d.Name)
   for src in list(App.listDocuments().values()):
@@ -32,6 +32,7 @@ def run():
   Gui.activeDocument().activeView().saveImage(str(root/'previews/monolithic_rear.png'),1800,1200,'White')
   for o,v in hide:o.Visibility=v
   Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll();ns['settle']();d.save()
+  Gui.activateWorkbench('AssemblyWorkbench')
   Gui.getMainWindow().showMaximized();Gui.getMainWindow().raise_();Gui.getMainWindow().activateWindow()
   (root/'reports/current_display.json').write_text(json.dumps({'file':d.FileName,'label':d.Label,'active':App.ActiveDocument.Name,'source_tips_visible':True},indent=2))
  except Exception:(root/'reports/current_display_error.txt').write_text(traceback.format_exc())

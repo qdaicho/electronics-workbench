@@ -5,7 +5,7 @@
     "24mm_4x8": 1
   },
   "total_sheets": 5,
-  "parts": 21,
+  "parts": 18,
   "bounds_and_spacing_passed": true,
   "stock_dimensions_mm": {
     "4x8": [
@@ -21,5 +21,5 @@
     "4x8": 10,
     "5x5": 4
   },
-  "notes": "Full-height monolithic back requires square stock. Tight4 mm edge margin: verify actual usable sheet size, cutter clearance and hold-down. All shelves are single24 mm blanks.11 mm spacers faced from18 mm offcuts. Retained PC/printer wood included."
+  "notes": "Full-height monolithic back requires square stock. Tight4 mm edge margin: verify actual usable sheet size, cutter clearance and hold-down. All shelves are single24 mm blanks.11 mm spacers faced from18 mm offcuts. PC deck included."
 }

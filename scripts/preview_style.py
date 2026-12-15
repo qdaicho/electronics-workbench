@@ -23,7 +23,7 @@ def style(doc,records):
     if getattr(o,'MaterialName','')=='polycarbonate':o.ViewObject.Transparency=75;o.Tip.ViewObject.Transparency=75
    if o.TypeId=='Part::Box' and d!=doc:
     if d.FileName.find('/equipment/')<0:continue
-    o.Visibility=True;o.ViewObject.ShapeColor=(0.12,0.16,0.19) if 'Monitor' in d.Label or 'PC' in d.Label else (0.22,0.42,0.50) if 'Component_Bin' in d.Label else (0.63,0.68,0.70)
+    o.Visibility=True;o.ViewObject.ShapeColor=(0.12,0.16,0.19) if 'Printer' in d.Label or 'Monitor' in d.Label or 'PC' in d.Label else (0.22,0.42,0.50) if 'Component_Bin' in d.Label else (0.63,0.68,0.70)
  doc.DeskTopSource.ViewObject.ShapeColor=(.78,.75,.64)
  for o in doc.Objects:
   if o.TypeId=='Assembly::AssemblyObject':o.Visibility=True

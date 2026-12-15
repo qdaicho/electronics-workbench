@@ -9,8 +9,5 @@ MN_Side_L,1,762,1515,18
 MN_Side_R,1,762,1515,18
 MN_Spacer,4,40,140,11
 MN_Top,1,1524,762,18
-MachineDeck,1,650,750,18.0
 MonitorPlate,1,160,160,18.0
 PCDeck,1,340,620,18.0
-StationRearBrace,1,650,150,18.0
-StationSideBrace,1,750,150,18.0

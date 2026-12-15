@@ -7,5 +7,5 @@ REF_MonoUbolt,8,Simplified purchased kit; confirm actual hardware dimensions and
 MN_PostBacker,4,Inside panel backer40x140x3 mm with two9 mm holes
 MN_UboltPlate,8,"Prefer matched purchased U-bolt backing plates; nominal64x50x3 mm,40 mm bore spacing"
 MN_LegPad,4,Firm protective25.4x248x2 mm pad
-Retained PC/printer hardware,existing,Unchanged approved stations; see BOM
+PC mounting hardware,existing,See PC deck and hangers in BOM
 Equipment mounting fittings,actual products,"Power strip, monitor arm and low-voltage light require their purchased mounting provisions"

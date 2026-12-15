@@ -3,7 +3,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import FreeCAD as A,Part
 from design import ROOT
-from export_manufacturing import dxf,svg
+from export_manufacturing import dxf
 cat=json.loads((ROOT/'manufacturing/part_catalog.json').read_text())
 used=set()
 for c in ['Modular_Lab','Maximum_Storage','Open_Work']:used.update(r['part'] for r in json.loads((ROOT/'reports'/f'{c}_instances.json').read_text()) if r['visible'])
@@ -43,7 +43,7 @@ for k in sorted(used):
     else:seg.append(['LINE',a.x,a.y,b.x,b.y])
   tag=f'{k}_POCKET_{i+1}_{op["face"]}_D{op["depth_mm"]}'
   pp=dict(p,actual_contours=seg)
-  (ROOT/'manufacturing/dxf'/f'{tag}.dxf').write_text(dxf(pp));(ROOT/'manufacturing/svg'/f'{tag}.svg').write_text(svg(pp,tag))
+  (ROOT/'manufacturing/dxf'/f'{tag}.dxf').write_text(dxf(pp))
   ops.append(dict(part=k,file=tag,**op))
 (ROOT/'manufacturing/pocket_operations.json').write_text(json.dumps(ops,indent=2))
 (ROOT/'manufacturing/edge_drilling.json').write_text(json.dumps({k:cat[k]['edge_drilling'] for k in used if k in cat and cat[k].get('edge_drilling')},indent=2))

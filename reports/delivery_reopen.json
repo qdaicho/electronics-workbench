@@ -1,23 +1,38 @@
 {
-  "Master": {
-    "links": 188,
+  "Modular_Lab": {
+    "links": 176,
     "unresolved": [],
     "solver": 0,
     "max_translation_drift_mm": 0.0,
-    "invalid_states": []
+    "invalid_states": [],
+    "part_design_sources": 22,
+    "printer_gap_mm": 0.0
+  },
+  "Master": {
+    "links": 176,
+    "unresolved": [],
+    "solver": 0,
+    "max_translation_drift_mm": 0.0,
+    "invalid_states": [],
+    "part_design_sources": 22,
+    "printer_gap_mm": 0.0
   },
   "Maximum_Storage": {
-    "links": 197,
+    "links": 185,
     "unresolved": [],
     "solver": 0,
     "max_translation_drift_mm": 0.0,
-    "invalid_states": []
+    "invalid_states": [],
+    "part_design_sources": 22,
+    "printer_gap_mm": 0.0
   },
   "Open_Work": {
-    "links": 188,
+    "links": 176,
     "unresolved": [],
     "solver": 0,
     "max_translation_drift_mm": 0.0,
-    "invalid_states": []
+    "invalid_states": [],
+    "part_design_sources": 22,
+    "printer_gap_mm": 0.0
   }
 }

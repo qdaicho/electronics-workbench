@@ -17,7 +17,6 @@ MN_Side_R,1,plywood,762,1515,18,freecad/parts/cnc/MN_Side_R.FCStd
 MN_Spacer,4,plywood,40,140,11,freecad/parts/cnc/MN_Spacer.FCStd
 MN_Top,1,plywood,1524,762,18,freecad/parts/cnc/MN_Top.FCStd
 MN_UboltPlate,8,hardware,64,50,3,freecad/parts/cnc/MN_UboltPlate.FCStd
-MachineDeck,1,plywood,650,750,18.0,freecad/parts/shelves/MachineDeck.FCStd
 MonitorArmSource,1,purchased reference,,,,assembly source
 MonitorDropSource,1,purchased reference,,,,assembly source
 MonitorPlate,1,plywood,160,160,18.0,freecad/parts/mounts/MonitorPlate.FCStd
@@ -37,12 +36,6 @@ REF_Oscilloscope,1,purchased reference,,,,assembly source
 REF_PC,1,purchased reference,,,,assembly source
 REF_Power_Strip,1,purchased reference,,,,assembly source
 REF_Printer,1,purchased reference,,,,assembly source
-REF_Spool,1,purchased reference,,,,assembly source
-StationPost,4,lumber,38.1,88.9,711.1,freecad/parts/structural/StationPost.FCStd
-StationRail,2,lumber,38.1,88.9,573.8,freecad/parts/structural/StationRail.FCStd
-StationRearBrace,1,plywood,650,150,18.0,freecad/parts/plywood/StationRearBrace.FCStd
-StationSideBrace,1,plywood,750,150,18.0,freecad/parts/plywood/StationSideBrace.FCStd
-StationSideRail,2,lumber,38.1,88.9,673.8,freecad/parts/structural/StationSideRail.FCStd
 TT_PCHanger,4,hardware,18,6,640.3,freecad/parts/mounts/TT_PCHanger.FCStd
 TT_PCHangerPlate,4,hardware,60,40,4,freecad/parts/mounts/TT_PCHangerPlate.FCStd
 VP_CNC_Mat,1,hardware,400,330,3,freecad/parts/mounts/VP_CNC_Mat.FCStd

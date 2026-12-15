@@ -11,4 +11,4 @@
 
 Repositioning: unload and temporarily support the shelf, remove all eight edge bolts, slide the single slab forward, and refit at matching 40 mm rows with its cross-dowels aligned. Outside side/rear access is required; the rear panel is set forward of the tabletop's back edge to provide a fastener access gap. Check equipment and cable clearance after every move. No under-shelf components need to be dismantled.
 
-Disassembly: remove equipment and shelves, release leg clamps, remove six cap bolts and lift off the top, then remove ten rear-to-side bolts and separate the three wall sheets. The shell becomes four flat single-piece panels. The approved printer/cabinet and PC station hardware remains as previously installed.
+Disassembly: remove equipment and shelves, release leg clamps, remove six cap bolts and lift off the top, then remove ten rear-to-side bolts and separate the three wall sheets. The shell becomes four flat single-piece panels. The printer sits directly on the filing cabinet, independent of the rack.
