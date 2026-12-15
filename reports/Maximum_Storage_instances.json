@@ -1,0 +1,2366 @@
+[
+  {
+    "name": "Component",
+    "label": "Existing tabletop \u2014 thickness unmeasured",
+    "part": "DeskTopSource",
+    "group": "Existing_Desk",
+    "pos": [
+      0,
+      0,
+      724.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component001",
+    "label": "Existing edge-aligned tubular steel leg \u2014 wall thickness assumed",
+    "part": "CL_DeskLeg",
+    "group": "Existing_Desk",
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component002",
+    "label": "Existing edge-aligned tubular steel leg \u2014 wall thickness assumed001",
+    "part": "CL_DeskLeg",
+    "group": "Existing_Desk",
+    "pos": [
+      0,
+      736.6,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component003",
+    "label": "Existing edge-aligned tubular steel leg \u2014 wall thickness assumed002",
+    "part": "CL_DeskLeg",
+    "group": "Existing_Desk",
+    "pos": [
+      1498.6,
+      0,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component004",
+    "label": "Existing edge-aligned tubular steel leg \u2014 wall thickness assumed003",
+    "part": "CL_DeskLeg",
+    "group": "Existing_Desk",
+    "pos": [
+      1498.6,
+      736.6,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component005",
+    "label": "Existing folded steel apron \u2014 provisional section",
+    "part": "CL_Apron_Long",
+    "group": "Existing_Desk",
+    "pos": [
+      25.4,
+      0,
+      649.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component006",
+    "label": "Existing folded steel apron \u2014 provisional section001",
+    "part": "CL_Apron_Long",
+    "group": "Existing_Desk",
+    "pos": [
+      25.4,
+      742,
+      649.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component007",
+    "label": "Existing side apron \u2014 provisional section",
+    "part": "CL_Apron_Side",
+    "group": "Existing_Desk",
+    "pos": [
+      0,
+      25.4,
+      724.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component008",
+    "label": "Existing side apron \u2014 provisional section001",
+    "part": "CL_Apron_Side",
+    "group": "Existing_Desk",
+    "pos": [
+      1504,
+      25.4,
+      724.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component009",
+    "label": "Existing underside channel \u2014 provisional position",
+    "part": "CL_Crossmember",
+    "group": "Existing_Desk",
+    "pos": [
+      480,
+      20,
+      724.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component010",
+    "label": "Existing underside channel \u2014 provisional position001",
+    "part": "CL_Crossmember",
+    "group": "Existing_Desk",
+    "pos": [
+      1024,
+      20,
+      724.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component011",
+    "label": "MN_Side_L",
+    "part": "MN_Side_L",
+    "group": "Left_Wall",
+    "pos": [
+      9,
+      0,
+      749.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component012",
+    "label": "REF_MonoJointSide",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      7,
+      709,
+      919.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component013",
+    "label": "REF_MonoJointSide001",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      7,
+      709,
+      1239.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component014",
+    "label": "REF_MonoJointSide002",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      7,
+      709,
+      1559.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component015",
+    "label": "REF_MonoJointSide003",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      7,
+      709,
+      1879.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component016",
+    "label": "REF_MonoJointSide004",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      7,
+      709,
+      2199.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component017",
+    "label": "REF_MonoJointCap",
+    "part": "REF_MonoJointCap",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      18,
+      200,
+      2266.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component018",
+    "label": "REF_MonoJointCap001",
+    "part": "REF_MonoJointCap",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      18,
+      560,
+      2266.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component019",
+    "label": "MN_Clamp_Front",
+    "part": "MN_Clamp_Front",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      -20,
+      -22,
+      369.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component020",
+    "label": "MN_Spacer",
+    "part": "MN_Spacer",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      -2,
+      30,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component021",
+    "label": "MN_PostBacker",
+    "part": "MN_PostBacker",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      27,
+      30,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component022",
+    "label": "REF_MonoPostBolt",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -22,
+      50,
+      809.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component023",
+    "label": "REF_MonoPostBolt001",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -22,
+      50,
+      889.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component024",
+    "label": "MN_LegPad",
+    "part": "MN_LegPad",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      -2,
+      0.0,
+      385.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component025",
+    "label": "REF_MonoUbolt",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      12.7,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component026",
+    "label": "REF_MonoUNuts",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      12.7,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component027",
+    "label": "MN_UboltPlate",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -23,
+      -19.3,
+      374.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component028",
+    "label": "REF_MonoUbolt001",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      12.7,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component029",
+    "label": "REF_MonoUNuts001",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      12.7,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component030",
+    "label": "MN_UboltPlate001",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -23,
+      -19.3,
+      594.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component031",
+    "label": "MN_Clamp_Rear",
+    "part": "MN_Clamp_Rear",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      -20,
+      674,
+      369.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component032",
+    "label": "MN_Spacer001",
+    "part": "MN_Spacer",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      -2,
+      720,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component033",
+    "label": "MN_PostBacker001",
+    "part": "MN_PostBacker",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      27,
+      720,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component034",
+    "label": "REF_MonoPostBolt002",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -22,
+      740,
+      809.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component035",
+    "label": "REF_MonoPostBolt003",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -22,
+      740,
+      889.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component036",
+    "label": "MN_LegPad001",
+    "part": "MN_LegPad",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      -2,
+      736.5999999999999,
+      385.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component037",
+    "label": "REF_MonoUbolt002",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      749.3,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component038",
+    "label": "REF_MonoUNuts002",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      749.3,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component039",
+    "label": "MN_UboltPlate002",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -23,
+      717.3,
+      374.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component040",
+    "label": "REF_MonoUbolt003",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      749.3,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component041",
+    "label": "REF_MonoUNuts003",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      0,
+      749.3,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component042",
+    "label": "MN_UboltPlate003",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      -23,
+      717.3,
+      594.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component043",
+    "label": "MN_Side_R",
+    "part": "MN_Side_R",
+    "group": "Right_Wall",
+    "pos": [
+      1497,
+      0,
+      749.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component044",
+    "label": "REF_MonoJointSide005",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1517,
+      709,
+      919.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component045",
+    "label": "REF_MonoJointSide006",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1517,
+      709,
+      1239.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component046",
+    "label": "REF_MonoJointSide007",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1517,
+      709,
+      1559.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component047",
+    "label": "REF_MonoJointSide008",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1517,
+      709,
+      1879.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component048",
+    "label": "REF_MonoJointSide009",
+    "part": "REF_MonoJointSide",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1517,
+      709,
+      2199.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component049",
+    "label": "REF_MonoJointCap002",
+    "part": "REF_MonoJointCap",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1506,
+      200,
+      2266.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component050",
+    "label": "REF_MonoJointCap003",
+    "part": "REF_MonoJointCap",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1506,
+      560,
+      2266.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component051",
+    "label": "MN_Clamp_Front001",
+    "part": "MN_Clamp_Front",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      1526,
+      -22,
+      369.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component052",
+    "label": "MN_Spacer002",
+    "part": "MN_Spacer",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      1515,
+      30,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component053",
+    "label": "MN_PostBacker002",
+    "part": "MN_PostBacker",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1494,
+      30,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component054",
+    "label": "REF_MonoPostBolt004",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1546,
+      50,
+      809.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component055",
+    "label": "REF_MonoPostBolt005",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1546,
+      50,
+      889.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component056",
+    "label": "MN_LegPad002",
+    "part": "MN_LegPad",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      1524,
+      0.0,
+      385.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component057",
+    "label": "REF_MonoUbolt004",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      12.7,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component058",
+    "label": "REF_MonoUNuts004",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      12.7,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component059",
+    "label": "MN_UboltPlate004",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1544,
+      -19.3,
+      374.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component060",
+    "label": "REF_MonoUbolt005",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      12.7,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component061",
+    "label": "REF_MonoUNuts005",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      12.7,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component062",
+    "label": "MN_UboltPlate005",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1544,
+      -19.3,
+      594.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component063",
+    "label": "MN_Clamp_Rear001",
+    "part": "MN_Clamp_Rear",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      1526,
+      674,
+      369.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component064",
+    "label": "MN_Spacer003",
+    "part": "MN_Spacer",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      1515,
+      720,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component065",
+    "label": "MN_PostBacker003",
+    "part": "MN_PostBacker",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1494,
+      720,
+      779.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component066",
+    "label": "REF_MonoPostBolt006",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1546,
+      740,
+      809.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component067",
+    "label": "REF_MonoPostBolt007",
+    "part": "REF_MonoPostBolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1546,
+      740,
+      889.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component068",
+    "label": "MN_LegPad003",
+    "part": "MN_LegPad",
+    "group": "Structural_Base_Frame",
+    "pos": [
+      1524,
+      736.5999999999999,
+      385.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component069",
+    "label": "REF_MonoUbolt006",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      749.3,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component070",
+    "label": "REF_MonoUNuts006",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      749.3,
+      399.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component071",
+    "label": "MN_UboltPlate006",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1544,
+      717.3,
+      374.29999999999995
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component072",
+    "label": "REF_MonoUbolt007",
+    "part": "REF_MonoUbolt",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      749.3,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component073",
+    "label": "REF_MonoUNuts007",
+    "part": "REF_MonoUNuts",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1524,
+      749.3,
+      619.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component074",
+    "label": "MN_UboltPlate007",
+    "part": "MN_UboltPlate",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1544,
+      717.3,
+      594.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component075",
+    "label": "MN_Back",
+    "part": "MN_Back",
+    "group": "Rear_Wall",
+    "pos": [
+      9,
+      718,
+      749.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component076",
+    "label": "MN_Top",
+    "part": "MN_Top",
+    "group": "Top_Cap",
+    "pos": [
+      0,
+      0,
+      2246.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component077",
+    "label": "REF_MonoJointCap004",
+    "part": "REF_MonoJointCap",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      450,
+      709,
+      2266.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component078",
+    "label": "REF_MonoJointCap005",
+    "part": "REF_MonoJointCap",
+    "group": "Fasteners_And_Connectors",
+    "pos": [
+      1074,
+      709,
+      2266.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component079",
+    "label": "MN_Shelf_Instrument",
+    "part": "MN_Shelf_Instrument",
+    "group": "Cassette_Instruments",
+    "pos": [
+      27.3,
+      300,
+      1163.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component080",
+    "label": "REF_MonoJointSide010",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      7,
+      350,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component081",
+    "label": "REF_MonoJointSide011",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      1517,
+      350,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component082",
+    "label": "REF_MonoJointSide012",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      7,
+      650,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component083",
+    "label": "REF_MonoJointSide013",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      1517,
+      650,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component084",
+    "label": "REF_MonoJointSide014",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      180,
+      720,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component085",
+    "label": "REF_MonoJointSide015",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      570,
+      720,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component086",
+    "label": "REF_MonoJointSide016",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      960,
+      720,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component087",
+    "label": "REF_MonoJointSide017",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Instruments",
+    "pos": [
+      1350,
+      720,
+      1175.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component088",
+    "label": "REF_Oscilloscope",
+    "part": "REF_Oscilloscope",
+    "group": "Cassette_Instruments",
+    "pos": [
+      100,
+      300,
+      1187.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component089",
+    "label": "REF_Function_Generator",
+    "part": "REF_Function_Generator",
+    "group": "Cassette_Instruments",
+    "pos": [
+      1110,
+      300,
+      1187.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component090",
+    "label": "REF_Power_Strip",
+    "part": "REF_Power_Strip",
+    "group": "Power_And_Cable_Management",
+    "pos": [
+      80,
+      635,
+      1094.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component091",
+    "label": "MN_Shelf_Machine",
+    "part": "MN_Shelf_Machine",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      27.3,
+      320,
+      1443.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component092",
+    "label": "REF_MonoJointSide018",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      7,
+      350,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component093",
+    "label": "REF_MonoJointSide019",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      1517,
+      350,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component094",
+    "label": "REF_MonoJointSide020",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      7,
+      650,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component095",
+    "label": "REF_MonoJointSide021",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      1517,
+      650,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component096",
+    "label": "REF_MonoJointSide022",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      180,
+      720,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component097",
+    "label": "REF_MonoJointSide023",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      570,
+      720,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component098",
+    "label": "REF_MonoJointSide024",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      960,
+      720,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component099",
+    "label": "REF_MonoJointSide025",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      1350,
+      720,
+      1455.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component100",
+    "label": "REF_Component_Bin",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      52,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component101",
+    "label": "REF_Component_Bin001",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      147,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component102",
+    "label": "REF_Component_Bin002",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      242,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component103",
+    "label": "REF_Component_Bin003",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      337,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component104",
+    "label": "REF_Component_Bin004",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      432,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component105",
+    "label": "REF_Component_Bin005",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      527,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component106",
+    "label": "REF_Component_Bin006",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      622,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component107",
+    "label": "REF_Component_Bin007",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      822,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component108",
+    "label": "REF_Component_Bin008",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      917,
+      335,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component109",
+    "label": "REF_Component_Bin009",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      52,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component110",
+    "label": "REF_Component_Bin010",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      147,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component111",
+    "label": "REF_Component_Bin011",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      242,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component112",
+    "label": "REF_Component_Bin012",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      337,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component113",
+    "label": "REF_Component_Bin013",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      432,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component114",
+    "label": "REF_Component_Bin014",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      527,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component115",
+    "label": "REF_Component_Bin015",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      622,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component116",
+    "label": "REF_Component_Bin016",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      822,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component117",
+    "label": "REF_Component_Bin017",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      917,
+      495,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component118",
+    "label": "VP_CNC_Mat",
+    "part": "VP_CNC_Mat",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      1032,
+      353,
+      1467.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component119",
+    "label": "REF_CNC3018",
+    "part": "REF_CNC3018",
+    "group": "Cassette_CNC_Rear",
+    "pos": [
+      1032,
+      353,
+      1470.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component120",
+    "label": "MN_Shelf_Storage",
+    "part": "MN_Shelf_Storage",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      27.3,
+      510,
+      1803.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component121",
+    "label": "REF_MonoJointSide026",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      7,
+      550,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component122",
+    "label": "REF_MonoJointSide027",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1517,
+      550,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component123",
+    "label": "REF_MonoJointSide028",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      7,
+      650,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component124",
+    "label": "REF_MonoJointSide029",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1517,
+      650,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component125",
+    "label": "REF_MonoJointSide030",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      180,
+      720,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component126",
+    "label": "REF_MonoJointSide031",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      570,
+      720,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component127",
+    "label": "REF_MonoJointSide032",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      960,
+      720,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component128",
+    "label": "REF_MonoJointSide033",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1350,
+      720,
+      1815.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component129",
+    "label": "REF_Component_Bin018",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      52,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component130",
+    "label": "REF_Component_Bin019",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      147,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component131",
+    "label": "REF_Component_Bin020",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      242,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component132",
+    "label": "REF_Component_Bin021",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      337,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component133",
+    "label": "REF_Component_Bin022",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      432,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component134",
+    "label": "REF_Component_Bin023",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      527,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component135",
+    "label": "REF_Component_Bin024",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      622,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component136",
+    "label": "REF_Component_Bin025",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      717,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component137",
+    "label": "REF_Component_Bin026",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      812,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component138",
+    "label": "REF_Component_Bin027",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      907,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component139",
+    "label": "REF_Component_Bin028",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1002,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component140",
+    "label": "REF_Component_Bin029",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1097,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component141",
+    "label": "REF_Component_Bin030",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1192,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component142",
+    "label": "REF_Component_Bin031",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1287,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component143",
+    "label": "REF_Component_Bin032",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_0",
+    "pos": [
+      1382,
+      515,
+      1827.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component144",
+    "label": "MN_Shelf_Storage001",
+    "part": "MN_Shelf_Storage",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      27.3,
+      510,
+      2003.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component145",
+    "label": "REF_MonoJointSide034",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      7,
+      550,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component146",
+    "label": "REF_MonoJointSide035",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1517,
+      550,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component147",
+    "label": "REF_MonoJointSide036",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      7,
+      650,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component148",
+    "label": "REF_MonoJointSide037",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1517,
+      650,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component149",
+    "label": "REF_MonoJointSide038",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      180,
+      720,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component150",
+    "label": "REF_MonoJointSide039",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      570,
+      720,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component151",
+    "label": "REF_MonoJointSide040",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      960,
+      720,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component152",
+    "label": "REF_MonoJointSide041",
+    "part": "REF_MonoJointSide",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1350,
+      720,
+      2015.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component153",
+    "label": "REF_Component_Bin033",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      52,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component154",
+    "label": "REF_Component_Bin034",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      147,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component155",
+    "label": "REF_Component_Bin035",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      242,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component156",
+    "label": "REF_Component_Bin036",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      337,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component157",
+    "label": "REF_Component_Bin037",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      432,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component158",
+    "label": "REF_Component_Bin038",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      527,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component159",
+    "label": "REF_Component_Bin039",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      622,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component160",
+    "label": "REF_Component_Bin040",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      717,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component161",
+    "label": "REF_Component_Bin041",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      812,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component162",
+    "label": "REF_Component_Bin042",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      907,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component163",
+    "label": "REF_Component_Bin043",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1002,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component164",
+    "label": "REF_Component_Bin044",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1097,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component165",
+    "label": "REF_Component_Bin045",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1192,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component166",
+    "label": "REF_Component_Bin046",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1287,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component167",
+    "label": "REF_Component_Bin047",
+    "part": "REF_Component_Bin",
+    "group": "Cassette_Upper_1",
+    "pos": [
+      1382,
+      515,
+      2027.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component168",
+    "label": "REF_Monitor",
+    "part": "REF_Monitor",
+    "group": "Monitor_Mount",
+    "pos": [
+      495.5,
+      195,
+      1059.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component169",
+    "label": "MonitorPlate",
+    "part": "MonitorPlate",
+    "group": "Monitor_Mount",
+    "pos": [
+      682,
+      268,
+      1189.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component170",
+    "label": "Monitor arm overhead reach \u2014 adjustable envelope",
+    "part": "MonitorArmSource",
+    "group": "Monitor_Mount",
+    "pos": [
+      732,
+      268,
+      1499.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component171",
+    "label": "Monitor arm front drop \u2014 adjustable envelope",
+    "part": "MonitorDropSource",
+    "group": "Monitor_Mount",
+    "pos": [
+      732,
+      268,
+      1229.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component172",
+    "label": "REF_LED",
+    "part": "REF_LED",
+    "group": "Power_And_Cable_Management",
+    "pos": [
+      210,
+      675,
+      1749.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component173",
+    "label": "REF_PC",
+    "part": "REF_PC",
+    "group": "PC_Station",
+    "pos": [
+      1120,
+      100,
+      80
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component174",
+    "label": "PCDeck",
+    "part": "PCDeck",
+    "group": "PC_Station",
+    "pos": [
+      1080,
+      60,
+      62
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component175",
+    "label": "TT_PCHanger",
+    "part": "TT_PCHanger",
+    "group": "PC_Station",
+    "pos": [
+      1080,
+      80,
+      80
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component176",
+    "label": "TT_PCHangerPlate",
+    "part": "TT_PCHangerPlate",
+    "group": "PC_Station",
+    "pos": [
+      1059,
+      63,
+      720.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component177",
+    "label": "TT_PCHanger001",
+    "part": "TT_PCHanger",
+    "group": "PC_Station",
+    "pos": [
+      1080,
+      620,
+      80
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component178",
+    "label": "TT_PCHangerPlate001",
+    "part": "TT_PCHangerPlate",
+    "group": "PC_Station",
+    "pos": [
+      1059,
+      603,
+      720.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component179",
+    "label": "TT_PCHanger002",
+    "part": "TT_PCHanger",
+    "group": "PC_Station",
+    "pos": [
+      1402,
+      80,
+      80
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component180",
+    "label": "TT_PCHangerPlate002",
+    "part": "TT_PCHangerPlate",
+    "group": "PC_Station",
+    "pos": [
+      1381,
+      63,
+      720.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component181",
+    "label": "TT_PCHanger003",
+    "part": "TT_PCHanger",
+    "group": "PC_Station",
+    "pos": [
+      1402,
+      620,
+      80
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component182",
+    "label": "TT_PCHangerPlate003",
+    "part": "TT_PCHangerPlate",
+    "group": "PC_Station",
+    "pos": [
+      1381,
+      603,
+      720.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component183",
+    "label": "StationPost",
+    "part": "StationPost",
+    "group": "Printer_Station",
+    "pos": [
+      -780,
+      0,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component184",
+    "label": "StationPost001",
+    "part": "StationPost",
+    "group": "Printer_Station",
+    "pos": [
+      -780,
+      661.1,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component185",
+    "label": "StationPost002",
+    "part": "StationPost",
+    "group": "Printer_Station",
+    "pos": [
+      -168.1,
+      0,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component186",
+    "label": "StationPost003",
+    "part": "StationPost",
+    "group": "Printer_Station",
+    "pos": [
+      -168.1,
+      661.1,
+      0
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component187",
+    "label": "StationRail",
+    "part": "StationRail",
+    "group": "Printer_Station",
+    "pos": [
+      -741.9,
+      0,
+      749.2
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component188",
+    "label": "StationRail001",
+    "part": "StationRail",
+    "group": "Printer_Station",
+    "pos": [
+      -741.9,
+      661.1,
+      749.2
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component189",
+    "label": "StationSideRail",
+    "part": "StationSideRail",
+    "group": "Printer_Station",
+    "pos": [
+      -780,
+      38.1,
+      800
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component190",
+    "label": "StationSideRail001",
+    "part": "StationSideRail",
+    "group": "Printer_Station",
+    "pos": [
+      -168.1,
+      38.1,
+      800
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component191",
+    "label": "MachineDeck",
+    "part": "MachineDeck",
+    "group": "Printer_Station",
+    "pos": [
+      -780,
+      0,
+      800
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component192",
+    "label": "StationRearBrace",
+    "part": "StationRearBrace",
+    "group": "Printer_Station",
+    "pos": [
+      -780,
+      768,
+      500
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component193",
+    "label": "StationSideBrace",
+    "part": "StationSideBrace",
+    "group": "Printer_Station",
+    "pos": [
+      -798,
+      0,
+      500
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component194",
+    "label": "REF_Printer",
+    "part": "REF_Printer",
+    "group": "Printer_Station",
+    "pos": [
+      -690,
+      10,
+      818
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component195",
+    "label": "REF_Spool",
+    "part": "REF_Spool",
+    "group": "Printer_Station",
+    "pos": [
+      -580,
+      630,
+      830
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component196",
+    "label": "REF_Filing_Cabinet",
+    "part": "REF_Filing_Cabinet",
+    "group": "Filing_Cabinet",
+    "pos": [
+      -690,
+      50,
+      0
+    ],
+    "visible": true
+  }
+]

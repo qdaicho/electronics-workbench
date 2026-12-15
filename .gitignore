@@ -1,0 +1,7 @@
+*.FCBak
+*.FCStd[0-9]*
+__pycache__/
+*.pyc
+*.zip
+reports/development_history/
+reports/current_display.json

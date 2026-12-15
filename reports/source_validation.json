@@ -1,0 +1,164 @@
+{
+  "parts": {
+    "CL_Apron_Long": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "CL_Apron_Side": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "CL_Crossmember": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "CL_DeskLeg": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Back": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Clamp_Front": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Clamp_Rear": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_LegPad": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_PostBacker": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Shelf_Instrument": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Shelf_Machine": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Shelf_Storage": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Side_L": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Side_R": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Spacer": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_Top": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MN_UboltPlate": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MachineDeck": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "MonitorPlate": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "PCDeck": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "StationPost": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "StationRail": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "StationRearBrace": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "StationSideBrace": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "StationSideRail": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "TT_PCHanger": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "TT_PCHangerPlate": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    },
+    "VP_CNC_Mat": {
+      "valid": true,
+      "solids": 1,
+      "unconstrained": []
+    }
+  },
+  "parameter_tests": [
+    {
+      "part": "MN_Shelf_Instrument",
+      "parameter": "Thickness",
+      "valid": true,
+      "changed": true
+    },
+    {
+      "part": "MN_Shelf_Instrument",
+      "parameter": "Width",
+      "valid": true,
+      "changed": true
+    },
+    {
+      "part": "MN_Side_L",
+      "parameter": "Depth",
+      "valid": true,
+      "changed": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "vertical_move_mm": 40,
+  "solver": 0,
+  "components_moved": 11,
+  "max_movement_error_mm": 0.0,
+  "slot_axes": [
+    {
+      "position": [
+        7,
+        350,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        1517,
+        350,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        7,
+        650,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        1517,
+        650,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        180,
+        720,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        570,
+        720,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        960,
+        720,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        1350,
+        720,
+        1175.3
+      ],
+      "aligned": true
+    }
+  ],
+  "movement_passed": true,
+  "interface_tests": [],
+  "moved_shelf_collisions": []
+}

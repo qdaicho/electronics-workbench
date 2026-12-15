@@ -1,0 +1,19 @@
+{
+  "revision": 12,
+  "monolithic_shell_panels": 4,
+  "tabletop_bearing_walls": 3,
+  "wall_bearing_area_mm2": 53892,
+  "shelf_panels": 4,
+  "shelf_thickness_mm": 24,
+  "under_shelf_structural_projection_mm": 0,
+  "shelf_edge_bolt_sets_each": 8,
+  "hook_slots": 2340,
+  "shell_furniture_bolt_sets": 16,
+  "leg_U_bolts": 8,
+  "stock": {
+    "18mm_4x8": 3,
+    "18mm_5x5": 1,
+    "24mm_4x8": 1
+  },
+  "slot_pattern_note": "Custom long-neck plywood hooks, not guaranteed IKEA interchangeability"
+}

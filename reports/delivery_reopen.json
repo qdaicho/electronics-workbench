@@ -1,0 +1,23 @@
+{
+  "Master": {
+    "links": 188,
+    "unresolved": [],
+    "solver": 0,
+    "max_translation_drift_mm": 0.0,
+    "invalid_states": []
+  },
+  "Maximum_Storage": {
+    "links": 197,
+    "unresolved": [],
+    "solver": 0,
+    "max_translation_drift_mm": 0.0,
+    "invalid_states": []
+  },
+  "Open_Work": {
+    "links": 188,
+    "unresolved": [],
+    "solver": 0,
+    "max_translation_drift_mm": 0.0,
+    "invalid_states": []
+  }
+}

@@ -1,0 +1,38 @@
+import FreeCAD as App,FreeCADGui as Gui,json,traceback,sys
+from pathlib import Path
+from PySide import QtCore,QtWidgets
+root=Path(__file__).resolve().parent.parent
+sys.path.insert(0,str(root/'scripts'))
+def run():
+ try:
+  ns={'__file__':str(root/'scripts/preview_style.py')}
+  exec((root/'scripts/preview_style.py').read_text().split('def render():')[0],ns)
+  for name,path in [('Maximum_Storage',root/'freecad/configurations/Maximum_Storage.FCStd'),('Open_Work',root/'freecad/configurations/Open_Work.FCStd'),('Modular_Lab',root/'freecad/configurations/Modular_Lab.FCStd'),('Master',root/'freecad/Electronics_Workbench_Assembly.FCStd')]:
+   d=App.openDocument(str(path));records=json.loads((root/'reports'/f'{"Modular_Lab" if name=="Master" else name}_instances.json').read_text());ns['style'](d,records)
+   d.Label='Workbench — REV 12 — MONOLITHIC — '+name
+   d.Assembly.Label='REV 12 · tabletop-bearing walls + flat shelves'
+   d.save()
+   if name!='Master':App.closeDocument(d.Name)
+  for src in list(App.listDocuments().values()):
+   if src.FileName.startswith(str(root)):src.save()
+  App.setActiveDocument(d.Name);Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll();ns['settle']()
+  Gui.activeDocument().activeView().saveImage(str(root/'previews/monolithic_isometric.png'),1800,1200,'White')
+  Gui.activeDocument().activeView().viewFront();Gui.activeDocument().activeView().fitAll();ns['settle']()
+  Gui.activeDocument().activeView().saveImage(str(root/'previews/monolithic_front.png'),1800,1200,'White')
+  # Structure-only view exposes shelf ledges, rear rails and diagonal straps.
+  hide=[]
+  for row in records:
+   if row['part'].startswith('REF_') and not row['part'].startswith(('REF_Lean','REF_Mono')) or row['group'] in ['Monitor_Mount','PC_Station','Printer_Station','Filing_Cabinet']:
+    o=d.getObject(row['name']);hide.append((o,o.Visibility));o.Visibility=False
+  Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll();ns['settle']()
+  Gui.activeDocument().activeView().saveImage(str(root/'previews/monolithic_structure.png'),1800,1200,'White')
+  Gui.activeDocument().activeView().viewFront();Gui.activeDocument().activeView().fitAll();ns['settle']()
+  Gui.activeDocument().activeView().saveImage(str(root/'previews/flat_shelves_front.png'),1800,1200,'White')
+  Gui.activeDocument().activeView().viewRear();Gui.activeDocument().activeView().fitAll();ns['settle']()
+  Gui.activeDocument().activeView().saveImage(str(root/'previews/monolithic_rear.png'),1800,1200,'White')
+  for o,v in hide:o.Visibility=v
+  Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll();ns['settle']();d.save()
+  Gui.getMainWindow().showMaximized();Gui.getMainWindow().raise_();Gui.getMainWindow().activateWindow()
+  (root/'reports/current_display.json').write_text(json.dumps({'file':d.FileName,'label':d.Label,'active':App.ActiveDocument.Name,'source_tips_visible':True},indent=2))
+ except Exception:(root/'reports/current_display_error.txt').write_text(traceback.format_exc())
+QtCore.QTimer.singleShot(2000,run)
