@@ -5,9 +5,9 @@ CL_Crossmember,2,hardware,20,35,722,freecad/parts/cnc/CL_Crossmember.FCStd
 CL_DeskLeg,4,hardware,25.4,25.4,724.3,freecad/parts/cnc/CL_DeskLeg.FCStd
 DeskTopSource,1,purchased reference,,,,assembly source
 MN_Back,1,plywood,1506,1515,18,freecad/parts/cnc/MN_Back.FCStd
-MN_Clamp_Front,2,plywood,110,560,18,freecad/parts/cnc/MN_Clamp_Front.FCStd
-MN_Clamp_Rear,2,plywood,110,560,18,freecad/parts/cnc/MN_Clamp_Rear.FCStd
-MN_LegPad,4,protective_liner,25.4,248,2,freecad/parts/cnc/MN_LegPad.FCStd
+MN_Clamp_Front,2,plywood,110,620,18,freecad/parts/cnc/MN_Clamp_Front.FCStd
+MN_Clamp_Rear,2,plywood,110,620,18,freecad/parts/cnc/MN_Clamp_Rear.FCStd
+MN_LegPad,4,protective_liner,25.4,308,2,freecad/parts/cnc/MN_LegPad.FCStd
 MN_PostBacker,4,hardware,40,140,3,freecad/parts/cnc/MN_PostBacker.FCStd
 MN_Shelf_Instrument,1,plywood,1469.4,399.70000000000005,24,freecad/parts/cnc/MN_Shelf_Instrument.FCStd
 MN_Shelf_Machine,1,plywood,1469.4,379.70000000000005,24,freecad/parts/cnc/MN_Shelf_Machine.FCStd
@@ -22,13 +22,13 @@ MonitorDropSource,1,purchased reference,,,,assembly source
 MonitorPlate,1,plywood,160,160,18.0,freecad/parts/mounts/MonitorPlate.FCStd
 PCDeck,1,plywood,340,620,18.0,freecad/parts/shelves/PCDeck.FCStd
 REF_CNC3018,1,purchased reference,,,,assembly source
-REF_Component_Bin,39,purchased reference,,,,assembly source
+REF_Component_Bin,30,purchased reference,,,,assembly source
 REF_Filing_Cabinet,1,purchased reference,,,,assembly source
 REF_Function_Generator,1,purchased reference,,,,assembly source
 REF_LED,1,purchased reference,,,,assembly source
 REF_Monitor,1,purchased reference,,,,assembly source
 REF_MonoJointCap,6,purchased reference,,,,assembly source
-REF_MonoJointSide,42,purchased reference,,,,assembly source
+REF_MonoJointSide,46,purchased reference,,,,assembly source
 REF_MonoPostBolt,8,purchased reference,,,,assembly source
 REF_MonoUNuts,8,purchased reference,,,,assembly source
 REF_MonoUbolt,8,purchased reference,,,,assembly source

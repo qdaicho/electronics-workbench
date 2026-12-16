@@ -1,7 +1,7 @@
 {
   "vertical_move_mm": 40,
   "solver": 0,
-  "components_moved": 11,
+  "components_moved": 15,
   "max_movement_error_mm": 0.0,
   "slot_axes": [
     {
@@ -16,6 +16,22 @@
       "position": [
         1517,
         350,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        7,
+        550,
+        1175.3
+      ],
+      "aligned": true
+    },
+    {
+      "position": [
+        1517,
+        550,
         1175.3
       ],
       "aligned": true

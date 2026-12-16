@@ -6,7 +6,7 @@ A plywood enclosure turns a 60 × 30 inch steel desk into a vertical electronics
 
 ![FreeCAD view of the populated bench with the printer on the filing cabinet](previews/monolithic_isometric.png)
 
-> **Revision 13 · CAD prototype.** All four saved assemblies reopen and solve with zero translation drift. Physical load capacity, clamp slip and resistance to tipping remain unverified. The rack plywood alone weighs an estimated [72–94 kg](reports/material_mass.json) depending on stock density. Check the desk and loaded assembly before building.
+> **Revision 14 · CAD prototype.** All four saved assemblies reopen and solve with zero translation drift. Physical load capacity, clamp slip and resistance to tipping remain unverified. The rack plywood alone weighs an estimated [72–94 kg](reports/material_mass.json) depending on stock density. Check the desk and loaded assembly before building.
 
 ## Open in FreeCAD
 
@@ -19,6 +19,18 @@ A plywood enclosure turns a 60 × 30 inch steel desk into a vertical electronics
 | Everyday electronics work | [Modular Lab](freecad/configurations/Modular_Lab.FCStd) | [Lab BOM](manufacturing/Modular_Lab_BOM.csv) |
 | More component bins | [Maximum Storage](freecad/configurations/Maximum_Storage.FCStd) | [Storage BOM](manufacturing/Maximum_Storage_BOM.csv) |
 | Upper shelves raised 80 mm | [Open Work](freecad/configurations/Open_Work.FCStd) | [Open BOM](manufacturing/Open_Work_BOM.csv) |
+
+### Choose a layout
+
+| Layout | Instrument spaces including scope and generator | Bins | Use |
+| --- | ---: | ---: | --- |
+| Modular Lab | 7 | 30 | Two meters flank the monitor. A third meter, a spectrum analyzer and a supply share the CNC shelf. |
+| Maximum Storage | 4 | 48 | Two rows of nine bins replace the optional instruments beside the CNC. Lift out the front row for rear access. |
+| Open Work | 2 | 30 | Leave the space beside the CNC empty and raise both upper shelves 80 mm. |
+
+![Maximum Storage front view](previews/storage.png)
+
+The teal instrument blocks reserve space only. The meters are 100 × 200 × 50 mm each, the supply is 220 × 300 × 160 mm and the analyzer is 393 × 116.5 × 207 mm. Check controls, connectors, ventilation and weight against actual equipment. The power strip remains below the first shelf.
 
 ### Assembly structure
 
@@ -35,11 +47,17 @@ Purchased equipment uses [reference models](freecad/equipment/) for clearance. T
 | Shelf | Top above desk | Depth | Clear gap below |
 | --- | ---: | ---: | ---: |
 | Instruments | 438 mm | 399.7 mm | 414 mm |
-| CNC 3018 storage | 718 mm | 379.7 mm | 256 mm |
-| Lower bins | 1,078 mm | 189.7 mm | 336 mm |
+| CNC 3018 storage | 678 mm | 379.7 mm | 216 mm |
+| Lower bins | 1,078 mm | 189.7 mm | 376 mm |
 | Upper bins | 1,278 mm | 189.7 mm | 176 mm |
 
-Each shelf uses eight M6 bolts, two through each side and four through the back. Recessed cross-dowels keep the underside clear. To change height, unload and support the shelf, then move the bolts to matching rows on the 40 mm grid. Leave access behind the bench. Bring the CNC down for cutting.
+The two deep shelves use ten M6 bolts each, three through each side and four through the back. The bin shelves use two per side and four at the back. Recessed cross-dowels keep the underside clear. To change height, unload and support the shelf, then move the bolts to matching rows on the 40 mm grid. Leave access behind the bench. Bring the CNC down for cutting.
+
+### Adjust and transport
+
+Change **GridOffsetZ** on a shelf assembly in integer steps and solve the root assembly. One step is 40 mm. The shelf, fasteners and equipment move together. Check for collisions after every move. Leave the monitor arm fixed unless its reach is redesigned.
+
+The [packing guide](assembly_instructions.md#packing-and-reassembly) uses the existing removable hardware. The one-piece back is the largest transport constraint. The [layout check](reports/layout.json) tests a 1,430 × 700 mm work rectangle to 304.8 mm above the desk. The walls and clamp fittings still occupy the perimeter.
 
 ## Panel design
 
@@ -47,7 +65,7 @@ Each shelf uses eight M6 bolts, two through each side and four through the back.
 | --- | --- |
 | ![Three tabletop-bearing walls and one-piece cap](previews/monolithic_structure.png) | ![Rear through-slot field and leg connections](previews/monolithic_rear.png) |
 
-The two sides and back rest along their full lower edges on the tabletop. A single cap closes the top. Four plywood plates connect the sides to the desk legs with two square U-bolts per leg. The desk needs no drilled holes. Allow an extra 35 mm on either side and 22 mm at the front and rear for hardware.
+The two sides and back rest along their full lower edges on the tabletop. A single cap closes the top. Four plywood plates connect the sides to the desk legs with two square U-bolts per leg spaced 280 mm apart. The desk needs no drilled holes. Allow an extra 35 mm on either side and 22 mm at the front and rear for hardware.
 
 The four 18 mm panels carry 2,340 rounded through-slots. The 5 × 15 mm slots repeat every 40 mm with alternate rows offset by 20 mm. Use long-neck hooks designed for thick plywood. Test a sample before cutting the full pattern. Overhead accessories need positive retention.
 

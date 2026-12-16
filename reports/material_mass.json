@@ -1,5 +1,5 @@
 {
-  "main_rack_plywood_kg_at_650": 93.79672653750235,
-  "main_rack_modeled_steel_kg_at_7850": 3.3449992624286597,
+  "main_rack_plywood_kg_at_650": 94.09804486530071,
+  "main_rack_modeled_steel_kg_at_7850": 3.4528571880116585,
   "excludes": "desk, equipment, rubber CNC mat, bins, PC deck and printer, unmodeled hardware; nominal threadless hardware geometry"
 }

@@ -235,7 +235,7 @@
     "pos": [
       -20,
       -22,
-      369.29999999999995
+      309.29999999999995
     ],
     "visible": true
   },
@@ -295,7 +295,7 @@
     "pos": [
       -2,
       0.0,
-      385.29999999999995
+      325.29999999999995
     ],
     "visible": true
   },
@@ -307,7 +307,7 @@
     "pos": [
       0,
       12.7,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -319,7 +319,7 @@
     "pos": [
       0,
       12.7,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -331,7 +331,7 @@
     "pos": [
       -23,
       -19.3,
-      374.29999999999995
+      314.29999999999995
     ],
     "visible": true
   },
@@ -379,7 +379,7 @@
     "pos": [
       -20,
       674,
-      369.29999999999995
+      309.29999999999995
     ],
     "visible": true
   },
@@ -439,7 +439,7 @@
     "pos": [
       -2,
       736.5999999999999,
-      385.29999999999995
+      325.29999999999995
     ],
     "visible": true
   },
@@ -451,7 +451,7 @@
     "pos": [
       0,
       749.3,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -463,7 +463,7 @@
     "pos": [
       0,
       749.3,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -475,7 +475,7 @@
     "pos": [
       -23,
       717.3,
-      374.29999999999995
+      314.29999999999995
     ],
     "visible": true
   },
@@ -619,7 +619,7 @@
     "pos": [
       1526,
       -22,
-      369.29999999999995
+      309.29999999999995
     ],
     "visible": true
   },
@@ -679,7 +679,7 @@
     "pos": [
       1524,
       0.0,
-      385.29999999999995
+      325.29999999999995
     ],
     "visible": true
   },
@@ -691,7 +691,7 @@
     "pos": [
       1524,
       12.7,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -703,7 +703,7 @@
     "pos": [
       1524,
       12.7,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -715,7 +715,7 @@
     "pos": [
       1544,
       -19.3,
-      374.29999999999995
+      314.29999999999995
     ],
     "visible": true
   },
@@ -763,7 +763,7 @@
     "pos": [
       1526,
       674,
-      369.29999999999995
+      309.29999999999995
     ],
     "visible": true
   },
@@ -823,7 +823,7 @@
     "pos": [
       1524,
       736.5999999999999,
-      385.29999999999995
+      325.29999999999995
     ],
     "visible": true
   },
@@ -835,7 +835,7 @@
     "pos": [
       1524,
       749.3,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -847,7 +847,7 @@
     "pos": [
       1524,
       749.3,
-      399.29999999999995
+      339.29999999999995
     ],
     "visible": true
   },
@@ -859,7 +859,7 @@
     "pos": [
       1544,
       717.3,
-      374.29999999999995
+      314.29999999999995
     ],
     "visible": true
   },
@@ -990,7 +990,7 @@
     "group": "Cassette_Instruments",
     "pos": [
       7,
-      650,
+      550,
       1175.3
     ],
     "visible": true
@@ -1002,7 +1002,7 @@
     "group": "Cassette_Instruments",
     "pos": [
       1517,
-      650,
+      550,
       1175.3
     ],
     "visible": true
@@ -1013,8 +1013,8 @@
     "part": "REF_MonoJointSide",
     "group": "Cassette_Instruments",
     "pos": [
-      180,
-      720,
+      7,
+      650,
       1175.3
     ],
     "visible": true
@@ -1025,8 +1025,8 @@
     "part": "REF_MonoJointSide",
     "group": "Cassette_Instruments",
     "pos": [
-      570,
-      720,
+      1517,
+      650,
       1175.3
     ],
     "visible": true
@@ -1037,7 +1037,7 @@
     "part": "REF_MonoJointSide",
     "group": "Cassette_Instruments",
     "pos": [
-      960,
+      180,
       720,
       1175.3
     ],
@@ -1049,7 +1049,7 @@
     "part": "REF_MonoJointSide",
     "group": "Cassette_Instruments",
     "pos": [
-      1350,
+      570,
       720,
       1175.3
     ],
@@ -1057,30 +1057,54 @@
   },
   {
     "name": "Component088",
-    "label": "REF_Oscilloscope",
-    "part": "REF_Oscilloscope",
+    "label": "REF_MonoJointSide018",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_Instruments",
     "pos": [
-      100,
-      300,
-      1187.3
+      960,
+      720,
+      1175.3
     ],
     "visible": true
   },
   {
     "name": "Component089",
-    "label": "REF_Function_Generator",
-    "part": "REF_Function_Generator",
+    "label": "REF_MonoJointSide019",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_Instruments",
     "pos": [
-      1110,
-      300,
-      1187.3
+      1350,
+      720,
+      1175.3
     ],
     "visible": true
   },
   {
     "name": "Component090",
+    "label": "REF_Oscilloscope",
+    "part": "REF_Oscilloscope",
+    "group": "Cassette_Instruments",
+    "pos": [
+      55,
+      310,
+      1187.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component091",
+    "label": "REF_Function_Generator",
+    "part": "REF_Function_Generator",
+    "group": "Cassette_Instruments",
+    "pos": [
+      1045,
+      310,
+      1187.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component092",
     "label": "REF_Power_Strip",
     "part": "REF_Power_Strip",
     "group": "Power_And_Cable_Management",
@@ -1092,218 +1116,194 @@
     "visible": true
   },
   {
-    "name": "Component091",
+    "name": "Component093",
+    "label": "DMM \u2014 optional clearance",
+    "part": "DMMSource",
+    "group": "Cassette_Instruments",
+    "pos": [
+      385,
+      315,
+      1187.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component094",
+    "label": "DMM \u2014 optional clearance001",
+    "part": "DMMSource001",
+    "group": "Cassette_Instruments",
+    "pos": [
+      1330,
+      315,
+      1187.3
+    ],
+    "visible": true
+  },
+  {
+    "name": "Component095",
     "label": "MN_Shelf_Machine",
     "part": "MN_Shelf_Machine",
     "group": "Cassette_CNC_Rear",
     "pos": [
       27.3,
       320,
-      1443.3
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component092",
-    "label": "REF_MonoJointSide018",
-    "part": "REF_MonoJointSide",
-    "group": "Cassette_CNC_Rear",
-    "pos": [
-      7,
-      350,
-      1455.3
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component093",
-    "label": "REF_MonoJointSide019",
-    "part": "REF_MonoJointSide",
-    "group": "Cassette_CNC_Rear",
-    "pos": [
-      1517,
-      350,
-      1455.3
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component094",
-    "label": "REF_MonoJointSide020",
-    "part": "REF_MonoJointSide",
-    "group": "Cassette_CNC_Rear",
-    "pos": [
-      7,
-      650,
-      1455.3
-    ],
-    "visible": true
-  },
-  {
-    "name": "Component095",
-    "label": "REF_MonoJointSide021",
-    "part": "REF_MonoJointSide",
-    "group": "Cassette_CNC_Rear",
-    "pos": [
-      1517,
-      650,
-      1455.3
+      1403.3
     ],
     "visible": true
   },
   {
     "name": "Component096",
-    "label": "REF_MonoJointSide022",
+    "label": "REF_MonoJointSide020",
     "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      180,
-      720,
-      1455.3
+      7,
+      350,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component097",
-    "label": "REF_MonoJointSide023",
+    "label": "REF_MonoJointSide021",
     "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      570,
-      720,
-      1455.3
+      1517,
+      350,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component098",
-    "label": "REF_MonoJointSide024",
+    "label": "REF_MonoJointSide022",
     "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      960,
-      720,
-      1455.3
+      7,
+      550,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component099",
-    "label": "REF_MonoJointSide025",
+    "label": "REF_MonoJointSide023",
     "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      1350,
-      720,
-      1455.3
+      1517,
+      550,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component100",
-    "label": "REF_Component_Bin",
-    "part": "REF_Component_Bin",
+    "label": "REF_MonoJointSide024",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      52,
-      335,
-      1467.3
+      7,
+      650,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component101",
-    "label": "REF_Component_Bin001",
-    "part": "REF_Component_Bin",
+    "label": "REF_MonoJointSide025",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      147,
-      335,
-      1467.3
+      1517,
+      650,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component102",
-    "label": "REF_Component_Bin002",
-    "part": "REF_Component_Bin",
+    "label": "REF_MonoJointSide026",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      242,
-      335,
-      1467.3
+      180,
+      720,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component103",
-    "label": "REF_Component_Bin003",
-    "part": "REF_Component_Bin",
+    "label": "REF_MonoJointSide027",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      337,
-      335,
-      1467.3
+      570,
+      720,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component104",
-    "label": "REF_Component_Bin004",
-    "part": "REF_Component_Bin",
+    "label": "REF_MonoJointSide028",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      432,
-      335,
-      1467.3
+      960,
+      720,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component105",
-    "label": "REF_Component_Bin005",
-    "part": "REF_Component_Bin",
+    "label": "REF_MonoJointSide029",
+    "part": "REF_MonoJointSide",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      527,
-      335,
-      1467.3
+      1350,
+      720,
+      1415.3
     ],
     "visible": true
   },
   {
     "name": "Component106",
-    "label": "REF_Component_Bin006",
-    "part": "REF_Component_Bin",
+    "label": "SSA3021X Plus \u2014 optional clearance",
+    "part": "SSA3021X_PlusSource",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      622,
-      335,
-      1467.3
+      52,
+      330,
+      1427.3
     ],
     "visible": true
   },
   {
     "name": "Component107",
-    "label": "REF_Component_Bin007",
-    "part": "REF_Component_Bin",
+    "label": "Bench PSU \u2014 optional clearance",
+    "part": "Bench_PSUSource",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      822,
-      335,
-      1467.3
+      475,
+      330,
+      1427.3
     ],
     "visible": true
   },
   {
     "name": "Component108",
-    "label": "REF_Component_Bin008",
-    "part": "REF_Component_Bin",
+    "label": "DMM \u2014 optional clearance002",
+    "part": "DMMSource002",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      917,
-      335,
-      1467.3
+      817,
+      330,
+      1427.3
     ],
     "visible": true
   },
@@ -1313,9 +1313,9 @@
     "part": "VP_CNC_Mat",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      1032,
-      353,
-      1467.3
+      1050,
+      345,
+      1427.3
     ],
     "visible": true
   },
@@ -1325,9 +1325,9 @@
     "part": "REF_CNC3018",
     "group": "Cassette_CNC_Rear",
     "pos": [
-      1032,
-      353,
-      1470.3
+      1050,
+      345,
+      1430.3
     ],
     "visible": true
   },
@@ -1345,7 +1345,7 @@
   },
   {
     "name": "Component112",
-    "label": "REF_MonoJointSide026",
+    "label": "REF_MonoJointSide030",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1357,7 +1357,7 @@
   },
   {
     "name": "Component113",
-    "label": "REF_MonoJointSide027",
+    "label": "REF_MonoJointSide031",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1369,7 +1369,7 @@
   },
   {
     "name": "Component114",
-    "label": "REF_MonoJointSide028",
+    "label": "REF_MonoJointSide032",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1381,7 +1381,7 @@
   },
   {
     "name": "Component115",
-    "label": "REF_MonoJointSide029",
+    "label": "REF_MonoJointSide033",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1393,7 +1393,7 @@
   },
   {
     "name": "Component116",
-    "label": "REF_MonoJointSide030",
+    "label": "REF_MonoJointSide034",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1405,7 +1405,7 @@
   },
   {
     "name": "Component117",
-    "label": "REF_MonoJointSide031",
+    "label": "REF_MonoJointSide035",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1417,7 +1417,7 @@
   },
   {
     "name": "Component118",
-    "label": "REF_MonoJointSide032",
+    "label": "REF_MonoJointSide036",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1429,7 +1429,7 @@
   },
   {
     "name": "Component119",
-    "label": "REF_MonoJointSide033",
+    "label": "REF_MonoJointSide037",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1441,7 +1441,7 @@
   },
   {
     "name": "Component120",
-    "label": "REF_Component_Bin009",
+    "label": "REF_Component_Bin",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1453,7 +1453,7 @@
   },
   {
     "name": "Component121",
-    "label": "REF_Component_Bin010",
+    "label": "REF_Component_Bin001",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1465,7 +1465,7 @@
   },
   {
     "name": "Component122",
-    "label": "REF_Component_Bin011",
+    "label": "REF_Component_Bin002",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1477,7 +1477,7 @@
   },
   {
     "name": "Component123",
-    "label": "REF_Component_Bin012",
+    "label": "REF_Component_Bin003",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1489,7 +1489,7 @@
   },
   {
     "name": "Component124",
-    "label": "REF_Component_Bin013",
+    "label": "REF_Component_Bin004",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1501,7 +1501,7 @@
   },
   {
     "name": "Component125",
-    "label": "REF_Component_Bin014",
+    "label": "REF_Component_Bin005",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1513,7 +1513,7 @@
   },
   {
     "name": "Component126",
-    "label": "REF_Component_Bin015",
+    "label": "REF_Component_Bin006",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1525,7 +1525,7 @@
   },
   {
     "name": "Component127",
-    "label": "REF_Component_Bin016",
+    "label": "REF_Component_Bin007",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1537,7 +1537,7 @@
   },
   {
     "name": "Component128",
-    "label": "REF_Component_Bin017",
+    "label": "REF_Component_Bin008",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1549,7 +1549,7 @@
   },
   {
     "name": "Component129",
-    "label": "REF_Component_Bin018",
+    "label": "REF_Component_Bin009",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1561,7 +1561,7 @@
   },
   {
     "name": "Component130",
-    "label": "REF_Component_Bin019",
+    "label": "REF_Component_Bin010",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1573,7 +1573,7 @@
   },
   {
     "name": "Component131",
-    "label": "REF_Component_Bin020",
+    "label": "REF_Component_Bin011",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1585,7 +1585,7 @@
   },
   {
     "name": "Component132",
-    "label": "REF_Component_Bin021",
+    "label": "REF_Component_Bin012",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1597,7 +1597,7 @@
   },
   {
     "name": "Component133",
-    "label": "REF_Component_Bin022",
+    "label": "REF_Component_Bin013",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1609,7 +1609,7 @@
   },
   {
     "name": "Component134",
-    "label": "REF_Component_Bin023",
+    "label": "REF_Component_Bin014",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_0",
     "pos": [
@@ -1633,7 +1633,7 @@
   },
   {
     "name": "Component136",
-    "label": "REF_MonoJointSide034",
+    "label": "REF_MonoJointSide038",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1645,7 +1645,7 @@
   },
   {
     "name": "Component137",
-    "label": "REF_MonoJointSide035",
+    "label": "REF_MonoJointSide039",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1657,7 +1657,7 @@
   },
   {
     "name": "Component138",
-    "label": "REF_MonoJointSide036",
+    "label": "REF_MonoJointSide040",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1669,7 +1669,7 @@
   },
   {
     "name": "Component139",
-    "label": "REF_MonoJointSide037",
+    "label": "REF_MonoJointSide041",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1681,7 +1681,7 @@
   },
   {
     "name": "Component140",
-    "label": "REF_MonoJointSide038",
+    "label": "REF_MonoJointSide042",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1693,7 +1693,7 @@
   },
   {
     "name": "Component141",
-    "label": "REF_MonoJointSide039",
+    "label": "REF_MonoJointSide043",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1705,7 +1705,7 @@
   },
   {
     "name": "Component142",
-    "label": "REF_MonoJointSide040",
+    "label": "REF_MonoJointSide044",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1717,7 +1717,7 @@
   },
   {
     "name": "Component143",
-    "label": "REF_MonoJointSide041",
+    "label": "REF_MonoJointSide045",
     "part": "REF_MonoJointSide",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1729,7 +1729,7 @@
   },
   {
     "name": "Component144",
-    "label": "REF_Component_Bin024",
+    "label": "REF_Component_Bin015",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1741,7 +1741,7 @@
   },
   {
     "name": "Component145",
-    "label": "REF_Component_Bin025",
+    "label": "REF_Component_Bin016",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1753,7 +1753,7 @@
   },
   {
     "name": "Component146",
-    "label": "REF_Component_Bin026",
+    "label": "REF_Component_Bin017",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1765,7 +1765,7 @@
   },
   {
     "name": "Component147",
-    "label": "REF_Component_Bin027",
+    "label": "REF_Component_Bin018",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1777,7 +1777,7 @@
   },
   {
     "name": "Component148",
-    "label": "REF_Component_Bin028",
+    "label": "REF_Component_Bin019",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1789,7 +1789,7 @@
   },
   {
     "name": "Component149",
-    "label": "REF_Component_Bin029",
+    "label": "REF_Component_Bin020",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1801,7 +1801,7 @@
   },
   {
     "name": "Component150",
-    "label": "REF_Component_Bin030",
+    "label": "REF_Component_Bin021",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1813,7 +1813,7 @@
   },
   {
     "name": "Component151",
-    "label": "REF_Component_Bin031",
+    "label": "REF_Component_Bin022",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1825,7 +1825,7 @@
   },
   {
     "name": "Component152",
-    "label": "REF_Component_Bin032",
+    "label": "REF_Component_Bin023",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1837,7 +1837,7 @@
   },
   {
     "name": "Component153",
-    "label": "REF_Component_Bin033",
+    "label": "REF_Component_Bin024",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1849,7 +1849,7 @@
   },
   {
     "name": "Component154",
-    "label": "REF_Component_Bin034",
+    "label": "REF_Component_Bin025",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1861,7 +1861,7 @@
   },
   {
     "name": "Component155",
-    "label": "REF_Component_Bin035",
+    "label": "REF_Component_Bin026",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1873,7 +1873,7 @@
   },
   {
     "name": "Component156",
-    "label": "REF_Component_Bin036",
+    "label": "REF_Component_Bin027",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1885,7 +1885,7 @@
   },
   {
     "name": "Component157",
-    "label": "REF_Component_Bin037",
+    "label": "REF_Component_Bin028",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [
@@ -1897,7 +1897,7 @@
   },
   {
     "name": "Component158",
-    "label": "REF_Component_Bin038",
+    "label": "REF_Component_Bin029",
     "part": "REF_Component_Bin",
     "group": "Cassette_Upper_1",
     "pos": [

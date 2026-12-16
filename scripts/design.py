@@ -94,7 +94,12 @@ P.update(SpanWidth=1450,SpanLeft=37,BeamDepth=50,BeamHeight=25,BeamWall=2,EndSho
 P["StoragePitch"]=95
 
 # Revision 9: regenerate mounts and matching assembly after changing this value.
-P["MountBoltSpacing"]=220
+P["MountBoltSpacing"]=280
 
 # Revision 10: low-cost keyed plywood frame and shelves.
 P.update(ScopeY=300, GeneratorY=300, LeanDeckWidth=1434, LeanBeamHeight=70, LeanDeckRear=695, LeanCncTop=718)
+
+# Current grid. Dimensions are reference envelopes, not equipment ratings.
+P.update(ScopeX=55,GeneratorX=1045,ScopeY=310,GeneratorY=310,CNCStorageLevel=678,CNCZ=1430.3,
+         ClampStationSpacing=280,PowerY=635,PowerZ=1094.3,ShelfWidth=1469.4)
+for config in CONFIGS.values():config['machine_top']=678

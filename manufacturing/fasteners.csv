@@ -1,11 +1,11 @@
 reference,quantity,scope
 REF_MonoJointCap,6,Simplified purchased kit; confirm actual hardware dimensions and thread engagement
-REF_MonoJointSide,42,Simplified purchased kit; confirm actual hardware dimensions and thread engagement
+REF_MonoJointSide,46,Simplified purchased kit; confirm actual hardware dimensions and thread engagement
 REF_MonoPostBolt,8,Simplified purchased kit; confirm actual hardware dimensions and thread engagement
 REF_MonoUNuts,8,Simplified purchased kit; confirm actual hardware dimensions and thread engagement
 REF_MonoUbolt,8,Simplified purchased kit; confirm actual hardware dimensions and thread engagement
 MN_PostBacker,4,Inside panel backer40x140x3 mm with two9 mm holes
 MN_UboltPlate,8,"Prefer matched purchased U-bolt backing plates; nominal64x50x3 mm,40 mm bore spacing"
-MN_LegPad,4,Firm protective25.4x248x2 mm pad
+MN_LegPad,4,Firm protective25.4x308x2 mm pad
 PC mounting hardware,existing,See PC deck and hangers in BOM
 Equipment mounting fittings,actual products,"Power strip, monitor arm and low-voltage light require their purchased mounting provisions"

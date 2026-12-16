@@ -20,6 +20,8 @@ def style(doc,records):
     for f in o.Group:
      if hasattr(f,'ViewObject'):f.Visibility=False
     o.Tip.Visibility=True;o.Tip.ViewObject.ShapeColor=color
+    o.Origin.Visibility=False
+    for datum in getattr(o.Origin,"OriginFeatures",[]):datum.Visibility=False
     if getattr(o,'MaterialName','')=='polycarbonate':o.ViewObject.Transparency=75;o.Tip.ViewObject.Transparency=75
    if o.TypeId=='Part::Box' and d!=doc:
     if d.FileName.find('/equipment/')<0:continue
@@ -36,6 +38,7 @@ def style(doc,records):
    o.Visibility=False
  for r in records:
   o=doc.getObject(r['name']);o.Visibility=r['visible']
+  if 'optional clearance' in r['label']:o.LinkedObject.ViewObject.ShapeColor=(0.12,0.46,0.51)
   if hasattr(o,'LinkVisibility'):o.LinkVisibility=r['visible']
  doc.recompute();App.setActiveDocument(doc.Name);Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll();Gui.updateGui();settle()
 

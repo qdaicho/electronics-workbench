@@ -18,7 +18,7 @@
     "printer_gap_mm": 0.0
   },
   "Maximum_Storage": {
-    "links": 185,
+    "links": 191,
     "unresolved": [],
     "solver": 0,
     "max_translation_drift_mm": 0.0,
@@ -27,7 +27,7 @@
     "printer_gap_mm": 0.0
   },
   "Open_Work": {
-    "links": 176,
+    "links": 171,
     "unresolved": [],
     "solver": 0,
     "max_translation_drift_mm": 0.0,

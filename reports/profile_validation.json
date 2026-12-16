@@ -1,0 +1,107 @@
+{
+  "MN_Back": {
+    "bottom_profile_area_mm2": 2140506.030741591,
+    "edges": 4088,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 38513526.483225755
+  },
+  "MN_Clamp_Front": {
+    "bottom_profile_area_mm2": 67818.29649258884,
+    "edges": 10,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 1220729.3368665988
+  },
+  "MN_Clamp_Rear": {
+    "bottom_profile_area_mm2": 67818.29649258884,
+    "edges": 10,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 1220729.3368665988
+  },
+  "MN_LegPad": {
+    "bottom_profile_area_mm2": 7823.199999999999,
+    "edges": 4,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 15646.400000000001
+  },
+  "MN_PostBacker": {
+    "bottom_profile_area_mm2": 5472.765497529613,
+    "edges": 6,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 16418.29649258884
+  },
+  "MN_Shelf_Instrument": {
+    "bottom_profile_area_mm2": 586683.0074876483,
+    "edges": 14,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 14066576.714574361
+  },
+  "MN_Shelf_Machine": {
+    "bottom_profile_area_mm2": 557295.0074876483,
+    "edges": 14,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 13361264.709162723
+  },
+  "MN_Shelf_Storage": {
+    "bottom_profile_area_mm2": 278236.2419901187,
+    "edges": 12,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 6666617.5167649165
+  },
+  "MN_Side_L": {
+    "bottom_profile_area_mm2": 1108605.5662433822,
+    "edges": 1736,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 19953132.800738174
+  },
+  "MN_Side_R": {
+    "bottom_profile_area_mm2": 1108605.5662433822,
+    "edges": 1736,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 19953132.800738174
+  },
+  "MN_Spacer": {
+    "bottom_profile_area_mm2": 5472.765497529613,
+    "edges": 6,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 60200.42047282575
+  },
+  "MN_Top": {
+    "bottom_profile_area_mm2": 1111363.2908956225,
+    "edges": 2372,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 20004539.236105267
+  },
+  "MN_UboltPlate": {
+    "bottom_profile_area_mm2": 3072.7654975296136,
+    "edges": 6,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 9218.296492588841
+  },
+  "MonitorPlate": {
+    "bottom_profile_area_mm2": 25394.22568118986,
+    "edges": 10,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 457096.0622614175
+  },
+  "PCDeck": {
+    "bottom_profile_area_mm2": 210545.53099505918,
+    "edges": 8,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 3789819.557911067
+  }
+}

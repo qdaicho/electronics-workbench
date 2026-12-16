@@ -1,0 +1,23 @@
+{
+  "Modular_Lab": {
+    "changed_pairs_with_overlapping_bounds": 120,
+    "interferences_over_1mm3": [],
+    "clear_1430x700x304_8_intrusions": [],
+    "bin_count": 30,
+    "optional_instrument_spaces": 5
+  },
+  "Maximum_Storage": {
+    "changed_pairs_with_overlapping_bounds": 120,
+    "interferences_over_1mm3": [],
+    "clear_1430x700x304_8_intrusions": [],
+    "bin_count": 48,
+    "optional_instrument_spaces": 2
+  },
+  "Open_Work": {
+    "changed_pairs_with_overlapping_bounds": 120,
+    "interferences_over_1mm3": [],
+    "clear_1430x700x304_8_intrusions": [],
+    "bin_count": 30,
+    "optional_instrument_spaces": 0
+  }
+}

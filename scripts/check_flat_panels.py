@@ -14,7 +14,7 @@ for row in rec:
  if not row['part'].startswith('MN_Shelf_'):continue
  o=d.getObject(row['name']);bb=o.Shape.BoundBox
  kits=[d.getObject(x['name']) for x in rec if x['group']==row['group'] and x['part']=='REF_MonoJointSide']
- assert len(kits)==8 and abs(bb.ZLength-24)<1e-5
+ assert len(kits)==(8 if row['part']=='MN_Shelf_Storage' else 10) and abs(bb.ZLength-24)<1e-5
  below=[x.Name for x in kits if x.Shape.BoundBox.ZMin<bb.ZMin-1e-5]
  above=[x.Name for x in kits if x.Shape.BoundBox.ZMax>bb.ZMax+1e-5]
  assert not below and not above,(row['group'],below,above)

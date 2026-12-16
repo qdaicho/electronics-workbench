@@ -25,16 +25,16 @@
       "thickness_mm": 24.0,
       "underside_height_above_table_mm": 414.0,
       "top_height_above_table_mm": 438.0,
-      "edge_bolt_sets": 8,
+      "edge_bolt_sets": 10,
       "hardware_below_slab": [],
       "hardware_above_slab": []
     },
     {
       "group": "Cassette_CNC_Rear",
       "thickness_mm": 24.0,
-      "underside_height_above_table_mm": 694.0,
-      "top_height_above_table_mm": 718.0,
-      "edge_bolt_sets": 8,
+      "underside_height_above_table_mm": 654.0,
+      "top_height_above_table_mm": 678.0,
+      "edge_bolt_sets": 10,
       "hardware_below_slab": [],
       "hardware_above_slab": []
     },

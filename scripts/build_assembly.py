@@ -71,10 +71,10 @@ def build(config,output=None,access=False):
  from monolithic_frame import frame
  frame(link,H)
  def spanning(name,level,tag,depth,bins=False):
-  top=H+(718 if tag=='Machine' else level+18)
+  top=H+(cfg['machine_top'] if tag=='Machine' else level+18)
   g=cassette(name,'Flat_three_edge_bolted_shelf',top-H);sub[g].setEditorMode('StationOffset',1)
-  sub[g].ReconfigureNote='Unload and support shelf. Remove eight M6 edge bolts from outside walls; withdraw the single shelf forward. Refit at matching40 mm rows. Cross-dowels are recessed within24 mm slab. Check all equipment clearances.'
-  front=700-depth;nodes=[550,650] if tag=='Storage' else [350,650]
+  sub[g].ReconfigureNote='Unload and support shelf. Remove all M6 edge bolts from outside walls; withdraw the single shelf forward. Refit at matching40 mm rows. Cross-dowels are recessed within24 mm slab. Check all equipment clearances.'
+  front=700-depth;nodes=[550,650] if tag=='Storage' else [350,550,650]
   link('MN_Shelf_'+tag,g,(27.3,front,top-24))
   leftrot=A.Rotation(V(1,0,0),V(0,0,1),V(0,-1,0),'ZXY')
   rightrot=A.Rotation(V(-1,0,0),V(0,0,1),V(0,1,0),'ZXY')
@@ -84,16 +84,29 @@ def build(config,output=None,access=False):
    link('REF_MonoJointSide',g,(1517,y,top-12),rightrot)
   for x in [180,570,960,1350]:link('REF_MonoJointSide',g,(x,720,top-12),rearrot)
   if bins:
-   for i in range(15):link('REF_Component_Bin',g,(52+P['StoragePitch']*i,front+5,top))
+   for i in range(15):
+    link('REF_Component_Bin',g,(52+P['StoragePitch']*i,front+5,top))
   return g
  instruments=spanning('Cassette_Instruments',420,'Instrument',400)
  link('REF_Oscilloscope',instruments,(P['ScopeX'],P['ScopeY'],P['ScopeZ']))
  link('REF_Function_Generator',instruments,(P['GeneratorX'],P['GeneratorY'],P['GeneratorZ']))
  link('REF_Power_Strip','Power_And_Cable_Management',(80,635,H+345))
- cnc=spanning('Cassette_CNC_Rear',660,'Machine',380)
- for yy in ([335,495] if config=='Maximum_Storage' else [335]):
-  for bx in [52+P['StoragePitch']*i for i in range(7)]+[822,917]:link('REF_Component_Bin',cnc,(bx,yy,H+718))
- link('VP_CNC_Mat',cnc,(1032,353,H+718));link('REF_CNC3018',cnc,(1032,353,H+721))
+ def reserve(key,group,x,y,z):
+  size=E[key][:3];src=doc.addObject('Part::Box',key+'Source')
+  src.Length,src.Width,src.Height=size;src.Visibility=False
+  link(src,group,(x,y,z),label=key.replace('_',' ')+' — optional clearance');src.Visibility=False
+ if config!='Open_Work':
+  for x in [385,1330]:reserve('DMM',instruments,x,315,H+438)
+ cnc=spanning('Cassette_CNC_Rear',cfg['machine_top']-18,'Machine',380)
+ z=H+cfg['machine_top']
+ if config=='Modular_Lab':
+  reserve('SSA3021X_Plus',cnc,52,330,z)
+  reserve('Bench_PSU',cnc,475,330,z)
+  reserve('DMM',cnc,817,330,z)
+ elif config=='Maximum_Storage':
+  for yy in [335,495]:
+   for bx in [52+P['StoragePitch']*i for i in range(7)]+[822,917]:link('REF_Component_Bin',cnc,(bx,yy,z))
+ link('VP_CNC_Mat',cnc,(1050,345,z));link('REF_CNC3018',cnc,(1050,345,z+3))
  for tier,level in enumerate(cfg['upper_levels']):spanning('Cassette_Upper_'+str(tier),level,'Storage',190,True)
  link('REF_Monitor','Monitor_Mount',(P['MonitorX'],P['MonitorY'],P['MonitorZ']))
  # Purchased/articulated monitor-arm envelope routes above the machine-storage deck.
@@ -119,10 +132,10 @@ def build(config,output=None,access=False):
   return o
  zone('Knee_clearance',(150,0,0),(900,600,650));zone('Chair_access',(150,-900,0),(1100,900,1100))
  zone('Cabinet_drawers_open',(-690,-450,0),(406,500,686))
- zone('Scope_cables',(P['ScopeX'],433,H+438),(312,70,151));zone('Generator_cables',(P['GeneratorX'],596,H+438),(260,70,107))
+ zone('Scope_cables',(P['ScopeX'],443,H+438),(312,70,151));zone('Generator_cables',(P['GeneratorX'],606,H+438),(260,70,107))
  for a in sub.values():a.Visibility=True
  root.Visibility=True
- root.addProperty('App::PropertyString','LoadPath','Design');root.LoadPath='Four single-piece18 mm plywood panels: left, rear, right and top. Integral through-slot fields accept long plywood-compatible hooks. Solid side and rear lanes carry single24 mm flat shelves through eight edge bolts each, with no parts underneath. CNC locating tenons and16 removable furniture bolts join the shell. Four simple drop plates and eight square U-bolts attach to existing steel legs without drilling. Geometry only; loads and desk stability unverified.'
+ root.addProperty('App::PropertyString','LoadPath','Design');root.LoadPath='Four single-piece18 mm plywood panels: left, rear, right and top. Integral through-slot fields accept long plywood-compatible hooks. Solid side and rear lanes carry single24 mm flat shelves through ten deep-shelf or eight shallow-shelf edge bolts, with no parts underneath. CNC locating tenons and16 removable furniture bolts join the shell. Four simple drop plates and eight square U-bolts attach to existing steel legs without drilling. Geometry only; loads and desk stability unverified.'
  doc.recompute();results={name:a.solve() for name,a in sub.items() if name in subanchors};results['ROOT']=root.solve();doc.recompute()
  path=output or ROOT/'freecad/configurations'/(config+'.FCStd');doc.saveAs(str(path))
  tag='CNC_Access' if access else config

@@ -12,12 +12,12 @@ def frame(link,H):
   for z in [100,420,740,1060,1380]:link('REF_MonoJointSide','Fasteners_And_Connectors',(1517 if mirror else 7,709,H+z+70),rot)
   for y in [200,560]:link('REF_MonoJointCap','Fasteners_And_Connectors',(1506 if mirror else 18,y,H+1517),SIDE_DOWN)
   for end,origin,cy,py in [('Front',-22,12.7,50),('Rear',674,749.3,740)]:
-   link('MN_Clamp_'+end,'Structural_Base_Frame',(1526 if mirror else -20,origin,H-380),LEFT)
+   link('MN_Clamp_'+end,'Structural_Base_Frame',(1526 if mirror else -20,origin,H-440),LEFT)
    link('MN_Spacer','Structural_Base_Frame',(1515 if mirror else -2,py-20,H+30),LEFT)
    link('MN_PostBacker','Fasteners_And_Connectors',(1494 if mirror else 27,py-20,H+30),LEFT)
    for z in [60,140]:link('REF_MonoPostBolt','Fasteners_And_Connectors',(1546 if mirror else -22,py,H+z),rot)
-   link('MN_LegPad','Structural_Base_Frame',(1524 if mirror else -2,cy-12.7,H-364),LEFT)
-   for z in [-350,-130]:
+   link('MN_LegPad','Structural_Base_Frame',(1524 if mirror else -2,cy-12.7,H-424),LEFT)
+   for z in [-410,-130]:
     link('REF_MonoUbolt','Fasteners_And_Connectors',(1524 if mirror else 0,cy,H+z),rot)
     link('REF_MonoUNuts','Fasteners_And_Connectors',(1524 if mirror else 0,cy,H+z),rot)
     link('MN_UboltPlate','Fasteners_And_Connectors',(1544 if mirror else -23,cy-32,H+z-25),LEFT)
